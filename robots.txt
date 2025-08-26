@@ -1,0 +1,7 @@
+# Robots.txt para correpormexico.mx
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://correpormexico.mx/sitemap.xml
